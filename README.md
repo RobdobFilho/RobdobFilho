@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Roberto 👋
 
-<!--
-**RobdobFilho/RobdobFilho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software na UnB**, buscando estágio em desenvolvimento e manutenção de software.
 
-Here are some ideas to get you started:
+## Sobre mim
+- 🎓 Cursando Engenharia de Software (previsão de formatura: 2030)
+- 🎮 Interesses: backend, frontend e programação de jogos
+- 🧪 Contribuí com testes unitários e de integração no projeto open source i-educar
+- 🌎 Inglês avançado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+Python · C · HTML · CSS · JavaScript · Git · Docker
+
+## Projetos
+- **Hoplife**: aplicação web de acompanhamento de metas (Django, Keycloak)
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/roberto-filho-b69409456/) · robertodobfilho@gmail.com
